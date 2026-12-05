@@ -5,6 +5,7 @@ import { ModeToggle } from '../ModeToggle';
 import { findSharedTrack, formatTime, parseLibrary, stepIndex, trackHash, trackOrigin, type Library, type Track } from './catalog';
 import { sharePath } from './share';
 import { trackUrl } from './source';
+import { StorageInfo } from './StorageInfo';
 import { detectTap, pretendSpectrum, type TapMode } from './tap';
 import { createScope, type Scope } from './visualiser';
 import './music.css';
@@ -234,6 +235,7 @@ export default function MusicRoom() {
             {entry.album.replace(/^.*\b(vol\. \d+)$/i, '$1')}{i === playingIn && index >= 0 && <span className="sr-only"> (playing)</span>}
           </button>)}
         </div>}
+        <StorageInfo track={track ?? album?.tracks[0]}/>
       </header>
 
       <section className="now" aria-label="Now playing">

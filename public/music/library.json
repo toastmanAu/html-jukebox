@@ -2603,6 +2603,223 @@
      }
     }
    ]
+  },
+  {
+   "id": "agile-machines",
+   "artist": "Based Knowledge",
+   "album": "Agile Machines",
+   "year": "2026",
+   "note": "Songs about cryptographic agility on Nervos CKB: locks are scripts, so a broken signature scheme can be swapped without a hard fork. Each track links the spec or RFC behind its lyrics. Vocals and music generated with the YuE2 song model; cover art with FLUX 3 Klein. Free to listen to and share for non-commercial use (YuE2 weights are CC BY-NC 4.0).",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Hard Coded Primitives Are Out of Pocket",
+     "style": "Hardcore boom bap",
+     "duration": 128.7,
+     "source": "RFC 24: Genesis Script List",
+     "link": "https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0024-ckb-genesis-script-list/0024-ckb-genesis-script-list.md",
+     "lyrics": "[Intro]\nYeah\nHard coded primitives\nThat's out of pocket\n\n[Verse]\nYou built a chain and you welded the curve to the floor\nOne signature scheme and you nailed it to the door\nEvery node checks it the same way, baked in the core\nSo when that curve starts cracking, what you got it for\nChanging it later means a fork and a fight\nEvery miner, every node, got to upgrade overnight\nExchanges, wallets, all of them in line\nCoordinating millions, and you're running out of time\nOn C K B the lock is code inside a cell\nThe chain don't know your curve and it don't need to tell\nIt runs the script and asks one question, yes or no\nDid the lock return zero, then the cell can go\n\n[Chorus]\nHard coded primitives, that's out of pocket\nLock it in the protocol and you can't unlock it\nPut it in a script, put the script in a cell\nWhen the math gets broken, you can swap it as well\n\n[Verse]\nI don't need permission and I don't need a vote\nWrite a new verifier, deploy it, that's all she wrote\nRISC-V in the virtual machine, any math will run\nIf it compiles down, then the lock is done\nSignature, hash, whatever you prefer\nThe consensus doesn't care which one you were\nThat's the difference, write it on the wall\nThe chain checks the script, the script checks it all\n\n[Chorus]\nHard coded primitives, that's out of pocket\nLock it in the protocol and you can't unlock it\nPut it in a script, put the script in a cell\nWhen the math gets broken, you can swap it as well\n\n[Verse]\nThey told me it's secure for a hundred years\nBut the math keeps moving and the papers keep appearing\nMachines reading research faster than we can\nSo I'm not betting everything on one curve's lifespan\nKeep the base layer simple, keep the logic in the lock\nUpgrade what you sign with, never stop the block\n\n[Outro]\nHard coded primitives\nOut of pocket",
+     "cover": "/music/covers/am/01.jpg",
+     "ckbfs": {
+      "typeId": "0xeeaca361d95783bc360968337efd825a8baf3e7ff2c039e20f09f6375210a899",
+      "contentHash": "0x3d184f987b79522dd0baa81ddc2b414aecccfd1cf4dc4ceae26dfc1463d2cc8a",
+      "bytes": 850223,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 2,
+     "title": "Whatcha Gonna Do (When the Algo Turns On You)",
+     "style": "Crunk",
+     "duration": 171.5,
+     "source": "The first SHA-1 collision (Google, 2017)",
+     "link": "https://security.googleblog.com/2017/02/announcing-first-sha1-collision.html",
+     "lyrics": "[Intro]\nWhatcha gonna do\nWhatcha gonna do\nWhen the algo turns on you\n\n[Verse]\nWoke up this morning, the forum's on fire\nSomebody broke the curve that your whole chain requires\nEvery key you got is sitting out in the open\nEvery wallet that you built is a door that's been opened\nNow the devs are in a call and the call goes long\nNeed a hard fork, need a client, need it out by dawn\nMiners want a meeting and the meeting wants a vote\nMeanwhile somebody's draining every coin they wrote\n\n[Chorus]\nWhatcha gonna do when the algo turns on you\nWhatcha gonna do, tell me whatcha gonna do\nDeploy a new lock, move your cells on through\nThat's whatcha gonna do when the algo turns on you\n\n[Verse]\nOver here it's different, nobody hit the panic\nThe lock is just a script, so the answer's mechanic\nSomebody writes a new one with a stronger scheme\nDeploys it in a cell, it's live on the machine\nYou send your cells across with a normal transaction\nNo fork, no vote, just a simple action\nThe old lock's still there for the ones who stay\nBut you moved to the new one and you're on your way\n\n[Chorus]\nWhatcha gonna do when the algo turns on you\nWhatcha gonna do, tell me whatcha gonna do\nDeploy a new lock, move your cells on through\nThat's whatcha gonna do when the algo turns on you\n\n[Bridge]\nThrow your hands up if your lock's a script\nThrow your hands up if you never got stuck\nThrow your hands up if you planned ahead\nThrow your hands up, throw your hands up\n\n[Verse]\nMove before it breaks, that's the smarter play\nDon't wait for the headline, migrate today\nThe tools are on the chain and the chain don't care\nWhich math you trust, just as long as it's there\n\n[Chorus]\nWhatcha gonna do when the algo turns on you\nWhatcha gonna do, tell me whatcha gonna do\nDeploy a new lock, move your cells on through\nThat's whatcha gonna do when the algo turns on you",
+     "cover": "/music/covers/am/02.jpg",
+     "ckbfs": {
+      "typeId": "0x167821043bf09a3d66effe7801690e66fe22b051f0fd82eb3c02313e48c64fb3",
+      "contentHash": "0x5d06864fdb24f77029df8d215d714d6495f59e0b3741d56aa7120e1b77f5f2e3",
+      "bytes": 1247581,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 3,
+     "title": "Secure Till It's Not",
+     "style": "Dark trap",
+     "duration": 151.0,
+     "source": "NIST Post-Quantum Cryptography",
+     "link": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+     "lyrics": "[Intro]\nSecure\nSecure till it's not\n\n[Verse]\nThey said M D five was good, it was the standard hash\nTwo thousand four, collisions, it was gone in a flash\nThen S H A one stood for years on the wall\nTwenty seventeen, Shattered, watched it fall\nEvery primitive is born with a clock on its back\nYou don't know the hour but you know there's an attack\nSomewhere in a lab, somewhere in a paper\nSomewhere in a model running faster, getting greater\n\n[Chorus]\nSecure till it's not, secure till it's not\nEvery lock's a promise and a promise can rot\nHold it while it's strong, let it go when it's caught\nEverything's secure, secure till it's not\n\n[Verse]\nNow the machines read the math while we sleep\nSearching through the proofs, digging in deep\nI'm not saying that the curve is broke today\nI'm saying that the day could come either way\nSo you build like the floor might drop\nYou build where the lock can change and the chain won't stop\nThat's the only kind of safe that I believe\nA system that can shed its skin and leave\n\n[Chorus]\nSecure till it's not, secure till it's not\nEvery lock's a promise and a promise can rot\nHold it while it's strong, let it go when it's caught\nEverything's secure, secure till it's not\n\n[Bridge]\nBits of security, a number on a page\nA guess about the future, a guess about the age\nOf the computer and the clever mind\nThat comes for every lock some day in time\n\n[Verse]\nSo I keep my keys behind a lock I can trade\nAnd I watch the research, I'm not afraid\nWhen it's time to move, I already know the route\nNew script, same cells, and I'm out\n\n[Chorus]\nSecure till it's not, secure till it's not\nEvery lock's a promise and a promise can rot\nHold it while it's strong, let it go when it's caught\nEverything's secure, secure till it's not",
+     "cover": "/music/covers/am/03.jpg",
+     "ckbfs": {
+      "typeId": "0x2551b929ae857f74de4e0886338e404e47c82a4f1d9d3be7e19fbb47cf90f1c2",
+      "contentHash": "0xa265f1e45b3d875a683324872457f33a41fca85d5880a6ad236109e2f3c5f7c2",
+      "bytes": 1142937,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 4,
+     "title": "What If You're Wrong?",
+     "style": "Jazz rap",
+     "duration": 131.0,
+     "source": "RFC 10: Eaglesong",
+     "link": "https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0010-eaglesong/0010-eaglesong.md",
+     "lyrics": "[Verse]\nLet me ask you something, take your time\nWhat if you're wrong about the thing you thought was fine\nWhat if the curve you trusted has a crack\nWhat if the proof had a hole and it's not coming back\nI ask myself the same, I'm not above it\nI love this chain but I gotta be honest\nThe signatures are scripts and that part's true\nBut not every piece of it is changeable too\n\n[Chorus]\nWhat if you're wrong, what if you're wrong\nWhat if the thing you built on isn't that strong\nAsk it out loud, ask it in a song\nBuild for the day that you find out you're wrong\n\n[Verse]\nThe hashes in the core, blake two b, that's fixed\nTransaction hashes, script hashes, they're in the mix\nEaglesong for the proof of work, that's in consensus\nChange those and you're forking, no pretenses\nSo the agility is real but it lives in the locks\nIn the type scripts, in the cells, in the boxes\nIt's a strong place to put it, where the money sleeps\nBut be clear about the parts the protocol keeps\n\n[Chorus]\nWhat if you're wrong, what if you're wrong\nWhat if the thing you built on isn't that strong\nAsk it out loud, ask it in a song\nBuild for the day that you find out you're wrong\n\n[Verse]\nAnd a hash is not a signature, they break in different ways\nQuantum hits the curves the hardest, hashes have longer days\nThat's why the signature's the thing you want to swap\nAnd that's exactly where they let you change the lock\nSo I'm not here to sell you something perfect\nI'm here to tell you where the change is worth it\nHumble in the build, honest in the claim\nAsk what if you're wrong, and you'll never be the same\n\n[Chorus]\nWhat if you're wrong, what if you're wrong\nWhat if the thing you built on isn't that strong\nAsk it out loud, ask it in a song\nBuild for the day that you find out you're wrong",
+     "cover": "/music/covers/am/04.jpg",
+     "ckbfs": {
+      "typeId": "0xadc10c141ed852806e9362cd603daa4d919ce3f47250c3820f03fab54ca52bef",
+      "contentHash": "0x5f3a5fb01b105acc6c5481e47457a3e8dff81091e48c18bbaa4a6dc93005d5f6",
+      "bytes": 906767,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 5,
+     "title": "The Lock Is Just a Script",
+     "style": "G-funk",
+     "duration": 159.5,
+     "source": "RFC 22: Transaction Structure",
+     "link": "https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0022-transaction-structure/0022-transaction-structure.md",
+     "lyrics": "[Intro]\nLean back\nThe lock is just a script\n\n[Verse]\nRolling through the genesis, block number zero\nSystem cells sitting there, no superhero\nThe default lock, secp two five six k one\nBlake one sixty of the public key, and then it's done\nMost folks think that lock's built into the chain\nBut it's a binary stored in a cell, plain\nSame as any other code that you deploy\nSame VM, same rules, same toy\n\n[Chorus]\nThe lock is just a script, the lock is just a script\nSitting in a cell where the code is kept\nNothing special about it, nothing on the throne\nWrite your own lock and you can call it home\n\n[Verse]\nCode hash points at the code you wanna run\nHash type tells you how to find it, data or type, that's fun\nArgs carry your key hash, twenty bytes long\nPut it all together and the lock is strong\nWhen you spend a cell the VM loads it in\nRuns your lock with the witness, see if you win\nReturn a zero and the cell is free\nAnything else and it stays with me\n\n[Chorus]\nThe lock is just a script, the lock is just a script\nSitting in a cell where the code is kept\nNothing special about it, nothing on the throne\nWrite your own lock and you can call it home\n\n[Verse]\nSo if the default lock ever starts to fade\nThere's nothing in the protocol that has to be remade\nAnother lock is waiting, sitting in a cell\nDifferent math inside it, working just as well\nCruising down the chain with the windows low\nAny curve I want and the chain don't know\n\n[Chorus]\nThe lock is just a script, the lock is just a script\nSitting in a cell where the code is kept\nNothing special about it, nothing on the throne\nWrite your own lock and you can call it home",
+     "cover": "/music/covers/am/05.jpg",
+     "ckbfs": {
+      "typeId": "0xa6a6761b9fc6204752d954b9aa1596fb38e1eb206ca826923908d148c5b0b5f3",
+      "contentHash": "0x27786f253186ad36003e1dc57ad5bcceb63e4b5d1b40648a587e8145f1117c32",
+      "bytes": 1056472,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 6,
+     "title": "No Hard Fork Needed",
+     "style": "80s electro",
+     "duration": 125.9,
+     "source": "RFC 3: CKB-VM",
+     "link": "https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0003-ckb-vm/0003-ckb-vm.md",
+     "lyrics": "[Intro]\nNo hard fork\nNo hard fork needed\n\n[Verse]\nNew algorithm, fresh off the press\nStandardized, peer reviewed, passed every test\nOther chains are drafting a proposal for a year\nArguing in forums while the threat gets near\nOver here a coder writes it up in C or Rust\nCompiles to RISC-V, that's the only must\nDeploys it in a cell with a transaction fee\nNow it's on the chain for the world to see\n\n[Chorus]\nNo hard fork needed, just deploy a cell\nNo hard fork needed, now the chain can tell\nNew math in a script, every node runs it fine\nNo hard fork needed, gonna use it on time\n\n[Verse]\nEvery full node runs the same machine\nC K B V M, RISC-V clean\nIt doesn't need an update to understand your math\nIt just executes the code and counts the cycles on the path\nNo miner needs to signal, no client needs a patch\nNew lock goes live and there's nothing to match\nUsers opt in when they're ready to go\nMove their cells across and the old ones go slow\n\n[Chorus]\nNo hard fork needed, just deploy a cell\nNo hard fork needed, now the chain can tell\nNew math in a script, every node runs it fine\nNo hard fork needed, gonna use it on time\n\n[Bridge]\nSay no hard fork\nNo hard fork\nSay just deploy\nJust deploy\n\n[Verse]\nThat's the beauty of a chain that's built to be a base\nKeep the consensus small, give the code the space\nThe future comes in faster than they plan\nShip it in a cell and the chain says yes we can\n\n[Chorus]\nNo hard fork needed, just deploy a cell\nNo hard fork needed, now the chain can tell\nNew math in a script, every node runs it fine\nNo hard fork needed, gonna use it on time",
+     "cover": "/music/covers/am/06.jpg",
+     "ckbfs": {
+      "typeId": "0x0d0d75f27de5aaf80c023b4462c909328a85b9098a007171a02d41e2bf40c8f2",
+      "contentHash": "0x30df326e730456f993b13439a4ca1be9927e78643d2bc60e4f8b0e1496233a7a",
+      "bytes": 819461,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 7,
+     "title": "Hash of the Key",
+     "style": "Drill",
+     "duration": 147.7,
+     "source": "RFC 24: Genesis Script List",
+     "link": "https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0024-ckb-genesis-script-list/0024-ckb-genesis-script-list.md",
+     "lyrics": "[Intro]\nHash of the key\nNever show the key\n\n[Verse]\nPublic key out in the open, that's a target on your back\nSitting on the ledger, waiting for the day they attack\nSome chains showed it from the start, paid to the key direct\nCoins sitting there for years with the key exposed, unchecked\nOn my lock the args hold a hash, twenty bytes, that's it\nBlake one sixty of the key, nothing more to fit\nNobody sees the key till the day I spend\nAnd by then the cell is moving to a brand new end\n\n[Chorus]\nHash of the key, hash of the key\nYou can see where it's locked but you can't see me\nShow it when I spend, then I'm gone, I'm free\nKeep it in the dark, just the hash of the key\n\n[Verse]\nNow listen close, it's not a perfect shield\nWhen I sign, the key is in the witness, it's revealed\nAnd if I reuse that address after spending once\nThe key is on the chain, so the hash don't do much\nSo rotate the lock, new key every time\nKeep the hash in the args and the key off the line\nIt buys you time, and time is what you need\nWhen the curve gets weak you can move with speed\n\n[Chorus]\nHash of the key, hash of the key\nYou can see where it's locked but you can't see me\nShow it when I spend, then I'm gone, I'm free\nKeep it in the dark, just the hash of the key\n\n[Verse]\nPull up on the curve with a quantum machine\nGotta find the key first, and the key ain't seen\nOnly hashes on the ledger, only hashes in the args\nThat's a harder kind of puzzle, that's a different kind of hard\nAnd when the day comes, I'm already on the move\nNew lock, new math, I got nothing to prove\n\n[Chorus]\nHash of the key, hash of the key\nYou can see where it's locked but you can't see me\nShow it when I spend, then I'm gone, I'm free\nKeep it in the dark, just the hash of the key",
+     "cover": "/music/covers/am/07.jpg",
+     "ckbfs": {
+      "typeId": "0x11c74baee64184ccb5f5539a08ff4b70362eb438bf435580762222523c39f1b0",
+      "contentHash": "0x3cace3b0c0c64b351668030583dedf179f299d2bac746479491be13aa6f8402a",
+      "bytes": 1131251,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 8,
+     "title": "Swap the Lock",
+     "style": "Memphis phonk",
+     "duration": 117.7,
+     "source": "RFC 42: Omnilock",
+     "link": "https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0042-omnilock/0042-omnilock.md",
+     "lyrics": "[Intro]\nSwap the lock\nSwap the lock\n\n[Verse]\nPull up to the cell and I'm spending it clean\nSign with the old lock one last time on the scene\nOutput to a new lock, new code hash inside\nPointing at a script where the stronger math reside\nCapacity the same, minus a little fee\nData comes along if the data's with me\nType script stays the same if I got a token there\nOnly the lock changes, I'm moving everywhere\n\n[Chorus]\nSwap the lock, swap the lock\nSame cell value, new lock on the block\nOld math out, new math in, don't stop\nEvery cell I got, I'mma swap the lock\n\n[Verse]\nOne transaction, that's all it takes\nInputs on the old, outputs on the new, no mistakes\nNo bridge, no wrapping, no custodian in between\nJust me and the chain and a lock that's clean\nDo it in batches if you got a lot of cells\nEvery input signed and the witness tells\nThe old lock checks the signature one more round\nThen the cells are sitting on the new lock's ground\n\n[Chorus]\nSwap the lock, swap the lock\nSame cell value, new lock on the block\nOld math out, new math in, don't stop\nEvery cell I got, I'mma swap the lock\n\n[Verse]\nDo it early, do it while the old lock's sound\nCause once it's broken somebody else could get it found\nRace against the breaker, you don't wanna be late\nSwap it while it's working, that's the move, don't wait\nCowbell ringing and the cells are on the go\nNew lock holding everything I own, you know\n\n[Chorus]\nSwap the lock, swap the lock\nSame cell value, new lock on the block\nOld math out, new math in, don't stop\nEvery cell I got, I'mma swap the lock",
+     "cover": "/music/covers/am/08.jpg",
+     "ckbfs": {
+      "typeId": "0x27c913774fce421296eb696248c15ebf9f982a8565912b68190c58bde37a1522",
+      "contentHash": "0x97436a20dc6fd616f45494cd74867cdfa2aba7e8d18198f7c73bccbc21377c55",
+      "bytes": 862919,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 9,
+     "title": "Hash-Based",
+     "style": "Jazzy boom bap",
+     "duration": 120.0,
+     "source": "FIPS 205: SLH-DSA",
+     "link": "https://csrc.nist.gov/pubs/fips/205/final",
+     "lyrics": "[Verse]\nLet me tell you about a signature that leans on hashes only\nNo curves, no lattices, the assumption is lonely\nS L H D S A, federal standard two oh five\nStateless hash based, keeps your keys alive\nBuilt on trees of hashes, few time keys at the leaves\nA hypertree of signatures, that's the way it weaves\nIf the hash holds strong then the signature stands\nThat's the smallest bet in cryptography's hands\n\n[Chorus]\nHash based, hash based\nOnly trust the hash, nothing else in the case\nBig signature, small key, slow pace\nBut it's standing when the curves get erased\n\n[Verse]\nNow here's the catch, I'll keep it real with you\nThe signatures are big, eight kilobytes up to nearly fifty\nTakes cycles to check, all those hashes add up\nOn a chain with a budget, you gotta fill the cup\nBut the public key is tiny, thirty two bytes or so\nAnd the security story is the simplest one I know\nYou don't need new math that we've only known for years\nJust a hash function, and the hash has no peers\n\n[Chorus]\nHash based, hash based\nOnly trust the hash, nothing else in the case\nBig signature, small key, slow pace\nBut it's standing when the curves get erased\n\n[Verse]\nOn C K B you put it in a lock, it runs today\nSomebody wrote the verifier, deployed it all the way\nWitness carries the signature, the lock does the work\nHashing up the tree to the root, no quirk\nConservative choice for the long haul\nIf you're scared of the future, this one's standing tall\n\n[Chorus]\nHash based, hash based\nOnly trust the hash, nothing else in the case\nBig signature, small key, slow pace\nBut it's standing when the curves get erased",
+     "cover": "/music/covers/am/09.jpg",
+     "ckbfs": {
+      "typeId": "0xd21fa864de88460da755d98db9ef07ffb72da7ea05f36887831a33cca9fe9158",
+      "contentHash": "0xda2c95c5b65fcaaf14152495f70b6b760ecc81b518a1a34211bf0fe19b5f4af5",
+      "bytes": 852958,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 10,
+     "title": "Lattice",
+     "style": "Cloud rap",
+     "duration": 187.1,
+     "source": "FIPS 204: ML-DSA",
+     "link": "https://csrc.nist.gov/pubs/fips/204/final",
+     "lyrics": "[Intro]\nLattice\nLost in the lattice\n\n[Verse]\nPoints in a grid in a space so wide\nHundreds of dimensions with the short vector hide\nFind it if you can, it's a needle in the dark\nThat's the hard problem and it leaves no mark\nM L D S A, standard two oh four\nTwenty twenty four, NIST opened the door\nModule lattices, learning with errors\nNoise in the numbers keeps away the terrors\n\n[Chorus]\nLost in the lattice, lost in the lattice\nQuantum can't find me, nobody can catch this\nShort vector hiding where the math is the thickest\nLost in the lattice, lost in the lattice\n\n[Verse]\nSignatures smaller than the hash based kind\nThree kilobytes or so, faster on the line\nPublic key's bigger, around two K\nBut it verifies quick, that's the trade they weigh\nNewer kind of math, so you watch it close\nResearchers poking at it, that's the way it goes\nBut the standard is out and the code is here\nPut it in a lock and the path is clear\n\n[Chorus]\nLost in the lattice, lost in the lattice\nQuantum can't find me, nobody can catch this\nShort vector hiding where the math is the thickest\nLost in the lattice, lost in the lattice\n\n[Bridge]\nFloating through the grid\nEvery point a guess\nNoise on every number\nNothing to confess\n\n[Verse]\nDeploy the verifier, compile it to RISC-V\nLattice lock on C K B, running for me\nAnd if the lattice cracks some day down the line\nSwap it for another, that's the whole design\n\n[Chorus]\nLost in the lattice, lost in the lattice\nQuantum can't find me, nobody can catch this\nShort vector hiding where the math is the thickest\nLost in the lattice, lost in the lattice",
+     "cover": "/music/covers/am/10.jpg",
+     "ckbfs": {
+      "typeId": "0x354f3404a53afcdc4c793b5c3c958cc38ba11ce0c613218b7d769d1783c9f129",
+      "contentHash": "0x823742107e49b18ee387361f47be8fdee7703c47fe26fe28b00786ae911fc6ff",
+      "bytes": 1352891,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 11,
+     "title": "Passkey",
+     "style": "Breakbeat",
+     "duration": 120.0,
+     "source": "W3C Web Authentication",
+     "link": "https://www.w3.org/TR/webauthn-2/",
+     "lyrics": "[Intro]\nPasskey\nTap it\n\n[Verse]\nPull out the phone, put my thumb on the glass\nSecure chip inside sign it fast\nNo seed phrase written on a paper in a drawer\nThe key never leaves, that's what the chip is for\nWeb authentication, the browser standard way\nCurve called secp two five six r one, they say\nDifferent from the default, a whole other curve\nBut the chain don't mind, it's got the nerve\n\n[Chorus]\nPasskey, passkey, tap it and it's signed\nDifferent curve, same chain, no fork in line\nThe lock knows the math and the chip knows the key\nThat's a passkey wallet on C K B\n\n[Verse]\nSomebody wrote a lock that verifies the r one curve\nDeployed it in a cell and it's ready to serve\nJoyID took it, made a wallet out of that\nSign with your face or your finger, simple as that\nNever had to ask the miners for a thing\nNever had to fork, never had to bring\nA proposal to a vote, never had to wait\nJust a script in a cell and the door's open, mate\n\n[Chorus]\nPasskey, passkey, tap it and it's signed\nDifferent curve, same chain, no fork in line\nThe lock knows the math and the chip knows the key\nThat's a passkey wallet on C K B\n\n[Verse]\nThat's the proof that it works, it already shipped\nNew curve on the chain from a script, just a script\nAnd the next one coming might be quantum safe\nSame road, same rules, same base\nTap it, tap it, the cell is mine\nTap it, tap it, every time\n\n[Chorus]\nPasskey, passkey, tap it and it's signed\nDifferent curve, same chain, no fork in line\nThe lock knows the math and the chip knows the key\nThat's a passkey wallet on C K B",
+     "cover": "/music/covers/am/11.jpg",
+     "ckbfs": {
+      "typeId": "0x2d0cf02934aee03216273b31eae137bcb3d5054aa11c6ef6129fc671486604f8",
+      "contentHash": "0xc612b371ee7c21a4ce17bbea0124c6a930608063daa72059cde007b7b0922fec",
+      "bytes": 822183,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 12,
+     "title": "Cycles",
+     "style": "UK grime",
+     "duration": 150.3,
+     "source": "RFC 14: VM Cycle Limits",
+     "link": "https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0014-vm-cycle-limits/0014-vm-cycle-limits.md",
+     "lyrics": "[Intro]\nCycles\nCount the cycles\n\n[Verse]\nNothing's free on the chain, everything's a cost\nEvery instruction counted, nothing gets lost\nSeventy million cycles, that's the limit per transaction\nGo over the line and there's no more action\nPost quantum check, that's a heavy load\nHash based verify, millions on the road\nLattice is quicker but it still takes weight\nTwo or three of these and you're filling up the plate\n\n[Chorus]\nCount the cycles, count the bytes\nQuantum safe ain't cheap but it's worth the fight\nBigger signature, bigger fee tonight\nCount the cycles, do it right\n\n[Verse]\nThen the bytes, the witness is fat\nSignature in kilobytes, you gotta pay for that\nFee is by the size, so the fee goes up\nMore bytes in the block, fewer fit in the cup\nAnd watch the old lock, it won't hash a witness\nOver thirty two K, that's the limit for business\nSo you put the big proof in your own lock's place\nPlan it out right, keep it in the space\n\n[Chorus]\nCount the cycles, count the bytes\nQuantum safe ain't cheap but it's worth the fight\nBigger signature, bigger fee tonight\nCount the cycles, do it right\n\n[Verse]\nI'm not gonna tell you that it's all smooth\nThere's a price on the future and you pay to move\nBut the price is known, it's printed on the tin\nCount the cycles, measure it, then go in\nBetter pay a little more than lose it all\nCount it up, count it up, before the fall\n\n[Chorus]\nCount the cycles, count the bytes\nQuantum safe ain't cheap but it's worth the fight\nBigger signature, bigger fee tonight\nCount the cycles, do it right",
+     "cover": "/music/covers/am/12.jpg",
+     "ckbfs": {
+      "typeId": "0xedf22a973fc59bb652b2ef3616ba181cb546ebb03f60f65c2a20445d525ed43c",
+      "contentHash": "0x4cd7614f3f1774364d03e63da4f1d8516de9e2e8237a1da3c470a15c445c65be",
+      "bytes": 1028499,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 13,
+     "title": "Agile",
+     "style": "Melodic trap",
+     "duration": 161.3,
+     "source": "NIST Post-Quantum Cryptography",
+     "link": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+     "lyrics": "[Intro]\nAgile\nStay agile\n\n[Verse]\nStarted with a question, what if you're wrong\nNow we're at the end and we're still going strong\nHard coded primitives, out of pocket from the start\nPut the math in a script, that's the work of art\nLock is just a script and the script is in a cell\nSwap it when it's time and you're doing well\nHash of the key keeps the key in the dark\nPasskey on the phone, already left its mark\n\n[Chorus]\nStay agile, stay agile\nChange the math, keep the chain the whole while\nEvery lock replaceable, every cell can move\nStay agile, that's the only proof\n\n[Verse]\nHash based, lattice, whatever comes next\nWrite the verifier, deploy it, it flexes\nCount the cycles, pay the bytes, that's the price\nSmall cost now to not pay twice\nSecure till it's not, so we're ready for the day\nWhatcha gonna do, we already know the way\nBase layer steady and the locks can grow\nThat's the C K B design, now you know\n\n[Chorus]\nStay agile, stay agile\nChange the math, keep the chain the whole while\nEvery lock replaceable, every cell can move\nStay agile, that's the only proof\n\n[Bridge]\nWhen the algo turns\nWe don't burn\nWe just learn\nAnd we turn\n\n[Verse]\nSo here's to the builders who planned for the break\nWho kept the core small for the future's sake\nThe math will change, it always has before\nHard coded primitives, out of pocket, out the door\n\n[Chorus]\nStay agile, stay agile\nChange the math, keep the chain the whole while\nEvery lock replaceable, every cell can move\nStay agile, that's the only proof",
+     "cover": "/music/covers/am/13.jpg",
+     "ckbfs": {
+      "typeId": "0x5ff1021f72fdfc59f5153c739f7b136830dd5eed8644209a40476d64c5732312",
+      "contentHash": "0xe865f675f5320fd87427e18bc9e8d7b62fb7a8f30a155eb1f15b8d484fa8281c",
+      "bytes": 1148203,
+      "contentType": "audio/webm"
+     }
+    }
+   ]
   }
  ]
 }

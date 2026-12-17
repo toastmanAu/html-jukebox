@@ -2820,6 +2820,223 @@
      }
     }
    ]
+  },
+  {
+   "id": "cipher-suite",
+   "artist": "Based Knowledge",
+   "album": "Cipher Suite",
+   "year": "2026",
+   "note": "A hip hop history of cryptography, from the Caesar shift to post-quantum lattices, one hip hop style per track. Each track links a reference for the history in its lyrics. AI-generated: vocals and music made with ACE Music V1 Flash (acemusic.ai); cover art with FLUX 3 Klein. Free to listen to and share.",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Shift Three",
+     "style": "80s electro",
+     "duration": 100.9,
+     "source": "Caesar cipher",
+     "link": "https://en.wikipedia.org/wiki/Caesar_cipher",
+     "lyrics": "[Intro]\nBack to Rome, fifty B.C.\nMove every letter over by three\n\n[Verse 1]\nJulius had a message for the general at the front\nA got turned to D, that was the whole stunt\nB became an E and the C became an F\nScramble up the alphabet with nothing on the left\nCouriers running with a scroll in the hand\nIf they catch the runner, they can't understand\nTwenty-five keys and that's all you get\nSimplest cipher that the world ever met\n\n[Chorus]\nShift three, shift three\nMove it on over, now you can't read me\nShift three, shift three\nRotate the letters, that's the old school key\n\n[Verse 2]\nBut a cipher with a key you can count on your hands\nFalls to anybody with an afternoon planned\nTry every shift till the words make sense\nBrute force, baby, that's the first offense\nStill we rock it on the forum as rot13\nHide the spoiler for the movie on the screen\nEvery lock you trust started here with a shift\nTwo thousand years and we still got the gift\n\n[Chorus]\nShift three, shift three\nMove it on over, now you can't read me\nShift three, shift three\nRotate the letters, that's the old school key",
+     "cover": "/music/covers/cs/01.jpg",
+     "ckbfs": {
+      "typeId": "0x14532a3b47c690d8dd2c938a89cfbf8723fcea46926746bf320223d1207677e6",
+      "contentHash": "0x48e41fecd5a095a663d6b928863953df0a81c8c703f49eca73d446ea17ce418f",
+      "bytes": 648800,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 2,
+     "title": "Count the Letters",
+     "style": "Memphis phonk",
+     "duration": 101.5,
+     "source": "Frequency analysis (al-Kindi)",
+     "link": "https://en.wikipedia.org/wiki/Frequency_analysis",
+     "lyrics": "[Intro]\nBaghdad, eight-fifty\nAl-Kindi in the house of wisdom\n\n[Verse 1]\nSwap every letter for a symbol, think you safe\nBut the language got a fingerprint it cannot erase\nE shows up the most, then T, then A\nCount the symbols in the message and they give it away\nAl-Kindi wrote it down a thousand years ago\nFrequency analysis, now the whole world know\nPattern in the noise, yeah the noise ain't clean\nMost common symbol is the most common thing\n\n[Chorus]\nCount the letters, count the letters\nEvery substitution falls apart, no better\nCount the letters, count the letters\nThe language tells on you, the pattern never scatters\n\n[Verse 2]\nMary Queen of Scots wrote her plans in code\nWalsingham's men read every word she wrote\nNomenclator cipher, thought that she was sealed\nCount the symbols, break it, and her fate was sealed\nSo if your cipher leaves the rhythm of the tongue\nThen the cryptanalyst gon' break it 'fore it's done\nHide the frequency or you don't hide at all\nStatistics in the dark, watch the kingdom fall\n\n[Chorus]\nCount the letters, count the letters\nEvery substitution falls apart, no better\nCount the letters, count the letters\nThe language tells on you, the pattern never scatters",
+     "cover": "/music/covers/cs/02.jpg",
+     "ckbfs": {
+      "typeId": "0x2863e45db68f70703356dc5af0381f147314a26c227872360e3454aa1ecd686b",
+      "contentHash": "0x78ee19c1e61306a9d0e4be3f89f2e0bbdf22d958b5352da392328317763593c9",
+      "bytes": 710552,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 3,
+     "title": "Indecipherable",
+     "style": "golden-age boom bap",
+     "duration": 129.2,
+     "source": "Vigenère cipher",
+     "link": "https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher",
+     "lyrics": "[Intro]\nLe chiffre indéchiffrable\nThey said nobody could break it\n\n[Verse 1]\nFifteen fifty-three, yo, Bellaso had the plan\nVigenère got the credit, that's the way it ran\nTake a keyword, line it up across the text\nEvery letter gets a different shift than the next\nNow the E's ain't E's, they spread across the board\nFrequency analysis can't find the chord\nThree hundred years they called it unbreakable\nPolyalphabetic, the style unmistakable\n\n[Chorus]\nIndecipherable, that's what they said\nKeyword on repeat running through my head\nIndecipherable till the pattern showed\nEvery key repeats, now the cipher's exposed\n\n[Verse 2]\nBabbage on the case and then Kasiski wrote it down\nFind the repeating chunks spaced evenly around\nMeasure out the gaps and you get the key length\nSplit it into columns and you break it at strength\nEvery column's just a Caesar shift again\nCount the letters in each and the secret ends\nLesson in the loop, never let your key repeat\nThat's the golden rule from the golden-age beat\n\n[Chorus]\nIndecipherable, that's what they said\nKeyword on repeat running through my head\nIndecipherable till the pattern showed\nEvery key repeats, now the cipher's exposed",
+     "cover": "/music/covers/cs/03.jpg",
+     "ckbfs": {
+      "typeId": "0xbbfb055918034f6415b18142681a0eaa9340d9f5349a0b61c28ebc4c04bde1e6",
+      "contentHash": "0xf143d805f22666336434c88c7812be01f52267f7fa09450a090d8d0ea1d8de85",
+      "bytes": 820423,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 4,
+     "title": "Bombe",
+     "style": "orchestral hip hop",
+     "duration": 106.4,
+     "source": "Cryptanalysis of the Enigma",
+     "link": "https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma",
+     "lyrics": "[Intro]\nBletchley Park, nineteen forty\nThe rotors turn every night\n\n[Verse 1]\nThree rotors and a plugboard, the Enigma machine\nHundred fifty million million settings in between\nEvery keypress steps the wheel and the wiring moves on\nSame letter twice, two different letters come along\nBut the Polish cracked it first, Rejewski had the math\nHanded it to Britain when the war was on the path\nTuring built the Bombe and the drums began to spin\nHunting for the settings that would let the Allies in\n\n[Chorus]\nSpin the Bombe, spin the Bombe\nMidnight till the morning, find the key before the dawn\nSpin the Bombe, spin the Bombe\nA letter never maps to itself, that's where it's gone\n\n[Verse 2]\nWeather reports and a \"Heil Hitler\" at the end\nCribs in every message that they didn't mean to send\nNo letter ever turns to itself, that's the flaw\nTurned a strength into a weakness, the machine had a law\nTen thousand people sworn to silence for life\nCodebreakers in the huts working day and night\nShortened the war, maybe two years, they say\nMathematics in the dark saved millions that day\n\n[Chorus]\nSpin the Bombe, spin the Bombe\nMidnight till the morning, find the key before the dawn\nSpin the Bombe, spin the Bombe\nA letter never maps to itself, that's where it's gone",
+     "cover": "/music/covers/cs/04.jpg",
+     "ckbfs": {
+      "typeId": "0xf77d7d6efc8650164897c44c4209f8b0c83e9e67449507fa328f51938b32e050",
+      "contentHash": "0x1452021a127d2d601fa567e6e607d4f8a5ed609aafdfe77f108a96f47f9d54db",
+      "bytes": 638074,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 5,
+     "title": "Use It Once",
+     "style": "soul sample",
+     "duration": 89.2,
+     "source": "One-time pad and Venona",
+     "link": "https://en.wikipedia.org/wiki/One-time_pad",
+     "lyrics": "[Intro]\nOnly once\nOnly once, baby\n\n[Verse 1]\nThere's a cipher nobody can ever break\nPerfect secrecy, Shannon proved it's no mistake\nKey as long as the message, random as the rain\nAdd it to the plaintext and it's noise again\nEvery message possible, every meaning there\nWithout the pad, the ciphertext is empty air\nBut the price of perfection is a promise you keep\nUse it once and then burn it, put the key to sleep\n\n[Chorus]\nUse it once, only once\nNever twice, never twice\nPerfect love, perfect lock\nBut it don't survive a second time\n\n[Verse 2]\nSoviets in the forties had the pages to spare\nBut the war got hungry and the pads ran bare\nPrinted some again and they used them twice\nVenona caught the echo and they paid the price\nLay two messages together and the key falls out\nForty years of reading what they talked about\nPerfect turned to broken with a single reuse\nThat's the oldest lesson, that's the oldest blues\n\n[Chorus]\nUse it once, only once\nNever twice, never twice\nPerfect love, perfect lock\nBut it don't survive a second time",
+     "cover": "/music/covers/cs/05.jpg",
+     "ckbfs": {
+      "typeId": "0x000af024b1a94a433699214f491f7217d85904330cb8e3f89437a6abe4ef2282",
+      "contentHash": "0xecf0fd193ab099483601d14c0d89daabbc8ac7620c3a10a060203c352968f657",
+      "bytes": 599181,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 6,
+     "title": "Mix the Paint",
+     "style": "G-funk",
+     "duration": 146.9,
+     "source": "Diffie-Hellman key exchange",
+     "link": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
+     "lyrics": "[Intro]\nNineteen seventy-six\nDiffie and Hellman, Stanford, California\n\n[Verse 1]\nHow you share a secret with a stranger on the street\nWhen everybody listening on every single beat\nUsed to need a courier, a briefcase and a chain\nNow we do it out in public and we never say the name\nTake a color that we both agree on, out in the light\nMix it with your secret, I mix mine on the night\nTrade the mixtures openly, let the whole world see\nAdd your secret one more time, now the color's you and me\n\n[Chorus]\nMix the paint, mix the paint\nOut in public, but they can't\nUnmix what we made\nSame color, never traded, that's the key exchange\n\n[Verse 2]\nSwap the paint for numbers and a prime that's really big\nG to the A mod P, that's the whole gig\nThey can see the public parts but the logarithm's hard\nDiscrete log keeps the secret, that's the guard\nMerkle had the puzzles and the GCHQ knew\nEllis, Cocks and Williamson had it first, it's true\nBut the paper hit the world and the world got free\nEvery HTTPS starts with this melody\n\n[Chorus]\nMix the paint, mix the paint\nOut in public, but they can't\nUnmix what we made\nSame color, never traded, that's the key exchange",
+     "cover": "/music/covers/cs/06.jpg",
+     "ckbfs": {
+      "typeId": "0x7b25a63541a709020e290894479bf058538137d10090803b7f6df91b3321a8d9",
+      "contentHash": "0x49293fce8a591a7d8698f2e12e9d5fc63f9b7be8877d6039d377d11ccf23bfed",
+      "bytes": 981225,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 7,
+     "title": "Two Big Primes",
+     "style": "90s hardcore",
+     "duration": 99.3,
+     "source": "RSA",
+     "link": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)",
+     "lyrics": "[Intro]\nR, S, A\nSeventy-seven, MIT\n\n[Verse 1]\nRivest, Shamir, Adleman, three names on the lock\nPick two primes, make 'em huge, multiply the stock\nEasy one way, you can multiply in a flash\nTry to go reverse and your computer gon' crash\nPublic key out, anybody can encrypt\nPrivate key home, only I can flip the script\nSign it with the private, verify with the public\nThat's the trapdoor, baby, that's the whole rubric\n\n[Chorus]\nTwo big primes, two big primes\nMultiply them easy, factor them for all time\nTwo big primes, two big primes\nKeep the factors secret and the message is mine\n\n[Verse 2]\nMartin Gardner put a challenge in the magazine\nRSA-129, the biggest number ever seen\nTook seventeen years and a thousand machines\nTo factor it apart, \"squeamish ossifrage,\" it means\nSo the keys got bigger, two thousand forty-eight\nEvery year the factoring gets better, so we wait\nTrapdoor math holding up the internet's spine\nLong as nobody factors those two big primes\n\n[Chorus]\nTwo big primes, two big primes\nMultiply them easy, factor them for all time\nTwo big primes, two big primes\nKeep the factors secret and the message is mine",
+     "cover": "/music/covers/cs/07.jpg",
+     "ckbfs": {
+      "typeId": "0x877edb1cd4a422221180c409dd64c0bef3febfbe6976835d2eeb32bea27bc117",
+      "contentHash": "0xca6d1d45b1549d629addd1d57fb3f3e8ea74af3a2fee011253c5ad52c74614ff",
+      "bytes": 660320,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 8,
+     "title": "Munitions",
+     "style": "crunk",
+     "duration": 78.1,
+     "source": "The Crypto Wars",
+     "link": "https://en.wikipedia.org/wiki/Crypto_Wars",
+     "lyrics": "[Intro]\nThis shirt is classified as a munition\nCrypto wars, let's go\n\n[Verse 1]\nNineties in the States, strong crypto was a weapon\nExport it overseas and you could end up in a session\nPhil Zimmermann released PGP for free\nPretty Good Privacy for you and me\nFeds opened a case, three years on his back\nSo they printed it in books, put the source code in a stack\nFirst Amendment, baby, you can't ban a page\nCode is speech, let it ring across the stage\n\n[Chorus]\nMunitions, munitions\nMath in a T-shirt, that's a weapon in position\nMunitions, munitions\nCrypto for the people, we ain't asking for permission\n\n[Verse 2]\nThen they came with the Clipper chip, a backdoor in the phone\nKey escrow for the government, you never talk alone\nMatt Blaze found the flaw and the Clipper went away\nBut the backdoor dream still comes back every day\nA key for the good guys is a key for the bad\nEvery door you build is a door they'll have\nCrypto wars never end, they just change the name\nKeep the math in the open, never play the game\n\n[Chorus]\nMunitions, munitions\nMath in a T-shirt, that's a weapon in position\nMunitions, munitions\nCrypto for the people, we ain't asking for permission",
+     "cover": "/music/covers/cs/08.jpg",
+     "ckbfs": {
+      "typeId": "0xa9aa64dd71eed7951023106486838f200042ebbfcd4d64d701dc95ff167dc769",
+      "contentHash": "0x6d74e1e05192b3b62b438a66d036a3be548f82a803021adf75cfedfa64c5a82b",
+      "bytes": 505812,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 9,
+     "title": "Avalanche",
+     "style": "UK drill",
+     "duration": 118.7,
+     "source": "Cryptographic hash functions",
+     "link": "https://en.wikipedia.org/wiki/Cryptographic_hash_function",
+     "lyrics": "[Intro]\nChange one bit\nWatch it all fall down\n\n[Verse 1]\nFeed it any size, get the same length back\nHash function grinding, it's a one-way track\nFlip a single bit in a gigabyte file\nHalf the output changes, that's the avalanche style\nCan't run it backwards, preimage resistant\nCan't find a twin, collision resistant\nFingerprint the data, put the digest on the chain\nBlocks link together with the hash in the frame\n\n[Chorus]\nAvalanche, avalanche\nOne bit moves and the whole thing crash\nAvalanche, avalanche\nSame in, same out, change it, it's a different hash\n\n[Verse 2]\nMD5 dropped, they found a collision\nSHA-1 next, Google shattered the decision\nTwo PDFs, different, but the hash was the same\nNow we on SHA-2 and SHA-3 in the game\nBlake and Keccak, sponge and the compression\nMerkle trees stacking, that's a whole progression\nPasswords salted, never store them in the clear\nHash it slow with Argon, keep the crackers out of here\n\n[Chorus]\nAvalanche, avalanche\nOne bit moves and the whole thing crash\nAvalanche, avalanche\nSame in, same out, change it, it's a different hash",
+     "cover": "/music/covers/cs/09.jpg",
+     "ckbfs": {
+      "typeId": "0x8f841f7694613bfe9d4f926939cad14497ea527245b5c8524b84e2330027dfc0",
+      "contentHash": "0xb0d0d1d2f8cb59567be52395525fdf6eacde27843b946f654a26978027c7c622",
+      "bytes": 836775,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 10,
+     "title": "On the Curve",
+     "style": "cloud rap",
+     "duration": 111.9,
+     "source": "Elliptic-curve cryptography",
+     "link": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography",
+     "lyrics": "[Intro]\nY squared equals x cubed plus a x plus b\nFloating on the curve\n\n[Verse 1]\nDraw a line through two points and it hits a third\nFlip it on the axis, that's the addition word\nAdd a point to itself a billion times\nEasy to compute it, but you can't rewind\nSmaller keys, same strength, that's the elliptic way\nTwo fifty-six bits does what RSA weighs\nIn three thousand bits, so the phone stays light\nEvery signature you make is a curve in the night\n\n[Chorus]\nOn the curve, on the curve\nFloating through a finite field, I'm lost in the swerve\nOn the curve, on the curve\nScalar times the point, that's a secret well preserved\n\n[Verse 2]\nSecp256k1 holding every coin\nEd25519 everywhere you join\nBut the nonce gotta be random, never use it twice\nSony signed the PlayStation and they paid the price\nSame nonce, two signatures, solve it for the key\nPrivate key exposed for the world to see\nDual EC had a backdoor in the constants they chose\nTrust the curve that's explained, where the reasoning shows\n\n[Chorus]\nOn the curve, on the curve\nFloating through a finite field, I'm lost in the swerve\nOn the curve, on the curve\nScalar times the point, that's a secret well preserved",
+     "cover": "/music/covers/cs/10.jpg",
+     "ckbfs": {
+      "typeId": "0x6610d3a6c94cd43b890f5df5d8eedb739bb68c95483471c54e68c012660b320a",
+      "contentHash": "0x828b1ab45d9669a8ab671314600b08f166b44aef4a8eef505b4cd7d4a0b2c21a",
+      "bytes": 880222,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 11,
+     "title": "Prove It",
+     "style": "jazz rap",
+     "duration": 105.6,
+     "source": "Zero-knowledge proofs",
+     "link": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
+     "lyrics": "[Intro]\nI know the secret\nBut I'm not gonna tell you\n\n[Verse 1]\nPicture a cave with a door in the back\nOnly open with a word, and I know the track\nYou wait outside and you call out a side\nI walk out that way every time, no lie\nDo it twenty times and the odds get thin\nI can't be guessing, I must know the way in\nBut you never heard the word, never learned a thing\nThat's zero knowledge, let the proof sing\n\n[Chorus]\nProve it, prove it\nWithout showing what I know\nProve it, prove it\nTruth without the secret, let it go\n\n[Verse 2]\nGoldwasser, Micali and Rackoff in eighty-five\nProved a proof could hide and still keep the truth alive\nNow we got SNARKs, tiny proofs, verify fast\nRoll the whole block up and compress the past\nProve that I'm old enough, don't show my birth date\nProve that I can pay, don't show my whole estate\nPrivacy and trust, used to have to pick one\nNow the math gives both and the choosing is done\n\n[Chorus]\nProve it, prove it\nWithout showing what I know\nProve it, prove it\nTruth without the secret, let it go",
+     "cover": "/music/covers/cs/11.jpg",
+     "ckbfs": {
+      "typeId": "0xccf3e5dab63a0ff68fca122b7dbef3e5b50fab6e3d10876c600ed6e08c2db1b0",
+      "contentHash": "0x747ebe18d1749506d6928ee48d7de2cbf7dbaff050f65602751070e3798fe218",
+      "bytes": 656607,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 12,
+     "title": "In the Lattice",
+     "style": "rap-rock trap",
+     "duration": 101.2,
+     "source": "Post-quantum cryptography",
+     "link": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+     "lyrics": "[Intro]\nQ-Day coming\nGet in the lattice\n\n[Verse 1]\nShor's algorithm sitting on a quantum machine\nFactor every prime, break every curve clean\nRSA gone, elliptic curves done\nEvery key we trusted falling one by one\nThey harvesting now, they decrypt later\nStore the traffic today, crack it on the paper\nSo we moving to the lattice, find the shortest vector\nHigh dimensions hiding like a maze with no exit\n\n[Chorus]\nIn the lattice, in the lattice\nQuantum can't touch it, never gonna crack it\nIn the lattice, in the lattice\nLearning with errors, put a little noise in the matrix\n\n[Verse 2]\nNIST ran the contest, eight years on the clock\nML-KEM and ML-DSA on the block\nSLH-DSA built on hashes alone\nFalcon on the side, now the standards are known\nHybrid in the handshake, classical and new\nIf one of them breaks, the other one gets through\nUpgrade before the qubits ever get the size\nCrypto agility, that's how we survive\n\n[Chorus]\nIn the lattice, in the lattice\nQuantum can't touch it, never gonna crack it\nIn the lattice, in the lattice\nLearning with errors, put a little noise in the matrix",
+     "cover": "/music/covers/cs/12.jpg",
+     "ckbfs": {
+      "typeId": "0xe2bd37d8b41d847f02a146f3c37dd1c44a6365217079f905f448897b961beed3",
+      "contentHash": "0x13ff475d54f51d96ec8aaa5e6506b2df93433921c858ab498d67db88dc0f7a64",
+      "bytes": 663234,
+      "contentType": "audio/webm"
+     }
+    },
+    {
+     "n": 13,
+     "title": "Don't Roll Your Own",
+     "style": "grime",
+     "duration": 132.5,
+     "source": "Kerckhoffs's principle",
+     "link": "https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle",
+     "lyrics": "[Intro]\nLast one\nListen\n\n[Verse 1]\nThink you smarter than the math, wrote your own cipher\nXOR with a password, think you been a sniper\nEverybody can make a lock they cannot break\nSchneier's law, now count up the mistakes\nTiming on the compare, leaking every byte\nPadding oracle talking all through the night\nECB mode, you can see the penguin there\nSame block, same output, pattern in the air\n\n[Chorus]\nDon't roll your own, don't roll your own\nUse the library that the whole world's known\nDon't roll your own, don't roll your own\nPeer review the code or you're standing alone\n\n[Verse 2]\nFrom Caesar to the lattice it's the same old song\nThe cipher's only strong till somebody proves it wrong\nKerckhoffs said it: the key's the only secret\nPublish the design and let the whole world tweak it\nConstant time, audited, tested to the bone\nTwenty years of people trying, that's a home\nSo respect the craft and respect the ones before\nEvery broken cipher taught us how to lock the door\n\n[Chorus]\nDon't roll your own, don't roll your own\nUse the library that the whole world's known\nDon't roll your own, don't roll your own\nPeer review the code or you're standing alone",
+     "cover": "/music/covers/cs/13.jpg",
+     "ckbfs": {
+      "typeId": "0x13c5cb62e47a759d49a0621f353b5f863739dc769cab069f5615caa011421375",
+      "contentHash": "0xcdc63a6af32b2a1d61a0f4521be602c2914584cfa9df14b60476ca5519e9dc17",
+      "bytes": 959439,
+      "contentType": "audio/webm"
+     }
+    }
+   ]
   }
  ]
 }
